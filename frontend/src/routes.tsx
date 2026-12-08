@@ -89,6 +89,9 @@ const PlotRentPage = lazy(() =>
 const Placeholder = lazy(() =>
   import("./pages/Placeholder").then((m) => ({ default: m.Placeholder })),
 );
+const NotFound = lazy(() =>
+  import("./pages/Placeholder").then((m) => ({ default: m.NotFound })),
+);
 
 // Factory so the same routes work standalone (basename "/") and federated
 // (basename "/irm" or whatever the host mounts us under).
@@ -142,7 +145,7 @@ export const createAppRouter = (basename: string = "/") =>
           { path: "commercial-ops/plot-rent", element: <PlotRentPage /> },
           { path: "commercial", element: <Placeholder title="Commercial" /> },
           { path: "settings", element: <Placeholder title="Settings" /> },
-          { path: "*", element: <Placeholder title="Not found" /> },
+          { path: "*", element: <NotFound /> },
         ],
       },
     ],

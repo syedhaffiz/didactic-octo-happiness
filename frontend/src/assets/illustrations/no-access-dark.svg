@@ -1,0 +1,48 @@
+<svg viewBox="0 0 240 180" width="240" xmlns="http://www.w3.org/2000/svg" height="180">
+  <title>No access</title>
+  <circle cx="120" cy="90" r="78" fill="#9686D6" fill-opacity="0.14" />
+  <ellipse cx="120" cy="160" rx="92" ry="9" fill="#FFFFFF" fill-opacity="0.06" />
+  <g>
+    <rect x="48" y="38" width="144" height="108" rx="8" fill="#1F1B29" stroke="#3A3550" stroke-width="1.5" />
+    <path d="M48 54 V46 a8 8 0 0 1 8 -8 H184 a8 8 0 0 1 8 8 V54 Z" fill="#9A72C9" />
+    <circle cx="58" cy="46" r="2.2" fill="#F4F1FA" opacity="0.75" />
+    <circle cx="66" cy="46" r="2.2" fill="#F4F1FA" opacity="0.75" />
+    <circle cx="74" cy="46" r="2.2" fill="#F4F1FA" opacity="0.75" />
+  </g>
+  <g opacity="0.7">
+    <rect x="60" y="66" width="30" height="22" rx="4" fill="#7EB3FF" fill-opacity="0.12" />
+    <rect x="60" y="94" width="30" height="22" rx="4" fill="#7EB3FF" fill-opacity="0.12" />
+    <rect x="150" y="66" width="30" height="22" rx="4" fill="#7EB3FF" fill-opacity="0.12" />
+    <rect x="150" y="94" width="30" height="22" rx="4" fill="#7EB3FF" fill-opacity="0.12" />
+    <rect x="60" y="124" width="120" height="6" rx="3" fill="#7EB3FF" fill-opacity="0.12" />
+    <rect x="60" y="134" width="72" height="5" rx="2.5" fill="#7EB3FF" fill-opacity="0.12" />
+  </g>
+  <path d="M120 50 L154 63 V94 C154 120 139 139 120 150 C101 139 86 120 86 94 V63 Z" fill="#9A72C9" />
+  <path d="M120 50 L154 63 V94 C154 120 139 139 120 150 Z" fill="#6E4A99" opacity="0.35" />
+  <path
+    d="M120 58 L147 68.5 V94 C147 115 135 131 120 141"
+    fill="none"
+    stroke="#B79BDB"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.6"
+  />
+  <path
+    d="M110.5 96 V88 a9.5 9.5 0 0 1 19 0 V96"
+    fill="none"
+    stroke="#F4F1FA"
+    stroke-width="4.5"
+    stroke-linecap="round"
+  />
+  <rect x="104" y="94" width="32" height="26" rx="5" fill="#F4F1FA" />
+  <circle cx="120" cy="104.5" r="3.8" fill="#9A72C9" />
+  <rect x="118.3" y="106" width="3.4" height="8" rx="1.7" fill="#9A72C9" />
+  <circle cx="153" cy="60" r="11" fill="#FF6B6B" stroke="#1F1B29" stroke-width="3" />
+  <rect x="147" y="58.5" width="12" height="3" rx="1.5" fill="#F4F1FA" />
+  <path d="M36 53 L37.4 56.6 L41 58 L37.4 59.4 L36 63 L34.6 59.4 L31 58 L34.6 56.6 Z" fill="#7FB0E8" />
+  <path
+    d="M208 120 L209.12 122.88 L212 124 L209.12 125.12 L208 128 L206.88 125.12 L204 124 L206.88 122.88 Z"
+    fill="#B79BDB"
+  />
+  <circle cx="210" cy="50" r="2.5" fill="#7FB0E8" />
+</svg>

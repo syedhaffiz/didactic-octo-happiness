@@ -1,0 +1,98 @@
+<svg viewBox="0 0 240 180" width="240" xmlns="http://www.w3.org/2000/svg" height="180">
+  <title>Work in progress</title>
+  <circle cx="120" cy="90" r="78" fill="#EDE7F6" />
+  <ellipse cx="120" cy="160" rx="92" ry="9" fill="#E6ECF6" />
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .irm-gear-cw {
+        animation: irm-gear-spin 8s linear infinite;
+      }
+      .irm-gear-ccw {
+        animation: irm-gear-spin 5s linear infinite reverse;
+      }
+    }
+    @keyframes irm-gear-spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+    .irm-gear-cw,
+    .irm-gear-ccw {
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+  </style>
+  <g>
+    <rect x="48" y="38" width="144" height="108" rx="8" fill="#FFFFFF" stroke="#D5DCEA" stroke-width="1.5" />
+    <path d="M48 54 V46 a8 8 0 0 1 8 -8 H184 a8 8 0 0 1 8 8 V54 Z" fill="#5E267F" />
+    <circle cx="58" cy="46" r="2.2" fill="#FFFFFF" opacity="0.75" />
+    <circle cx="66" cy="46" r="2.2" fill="#FFFFFF" opacity="0.75" />
+    <circle cx="74" cy="46" r="2.2" fill="#FFFFFF" opacity="0.75" />
+  </g>
+  <rect x="62" y="64" width="42" height="6" rx="3" fill="#EAF1FF" />
+  <rect x="62" y="75" width="26" height="5" rx="2.5" fill="#EAF1FF" />
+  <rect x="150" y="64" width="30" height="6" rx="3" fill="#EAF1FF" />
+  <rect x="150" y="64" width="19" height="6" rx="3" fill="#0D66CA" />
+  <rect x="64" y="104" width="12" height="28" rx="2" fill="#0D66CA" />
+  <rect x="82" y="88" width="12" height="44" rx="2" fill="#5E267F" />
+  <rect x="100" y="98" width="12" height="34" rx="2" fill="#0D66CA" />
+  <rect
+    x="118.75"
+    y="78.75"
+    width="10.5"
+    height="53.25"
+    rx="2"
+    fill="none"
+    stroke="#0D66CA"
+    stroke-width="1.5"
+    stroke-dasharray="3 2.5"
+  />
+  <rect
+    x="136.75"
+    y="94.75"
+    width="10.5"
+    height="37.25"
+    rx="2"
+    fill="none"
+    stroke="#0D66CA"
+    stroke-width="1.5"
+    stroke-dasharray="3 2.5"
+  />
+  <line x1="58" y1="132" x2="182" y2="132" stroke="#D5DCEA" stroke-width="1.5" stroke-linecap="round" />
+  <g class="irm-gear-cw">
+    <circle
+      cx="186"
+      cy="44"
+      r="16"
+      fill="none"
+      stroke="#0D66CA"
+      stroke-width="7.14"
+      stroke-dasharray="5.026548245743669 5.026548245743669"
+    />
+    <circle cx="186" cy="44" r="13.94" fill="#0D66CA" />
+    <circle cx="186" cy="44" r="5.44" fill="#FFFFFF" />
+  </g>
+  <g class="irm-gear-ccw">
+    <circle
+      cx="207"
+      cy="66"
+      r="9"
+      fill="none"
+      stroke="#8B5CB0"
+      stroke-width="4.2"
+      stroke-dasharray="3.5342917352885173 3.5342917352885173"
+    />
+    <circle cx="207" cy="66" r="8.2" fill="#8B5CB0" />
+    <circle cx="207" cy="66" r="3.2" fill="#FFFFFF" />
+  </g>
+  <rect x="38" y="155" width="30" height="6" rx="2" fill="#F36C2A" />
+  <path d="M46 155 L50.5 116 H55.5 L60 155 Z" fill="#F36C2A" />
+  <path d="M48.6 132 L49.3 126 H56.7 L57.4 132 Z" fill="#FFFFFF" />
+  <path d="M47.5 146 L48.1 140.5 H57.9 L58.5 146 Z" fill="#FFFFFF" />
+  <path d="M34 59 L35.4 62.6 L39 64 L35.4 65.4 L34 69 L32.6 65.4 L29 64 L32.6 62.6 Z" fill="#0D66CA" />
+  <path
+    d="M212 114 L213.12 116.88 L216 118 L213.12 119.12 L212 122 L210.88 119.12 L208 118 L210.88 116.88 Z"
+    fill="#8B5CB0"
+  />
+  <circle cx="28" cy="100" r="2.5" fill="#8B5CB0" />
+</svg>
